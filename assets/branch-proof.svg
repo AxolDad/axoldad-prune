@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" role="img" aria-labelledby="title desc">
+  <title id="title">Branch proof, then pruning</title>
+  <desc id="desc">One branch returns to main, one stays active, and one ends in a verified archive before pruning.</desc>
+  <rect width="800" height="170" rx="18" fill="#172421"/>
+  <path d="M49 91H744" stroke="#c9e6cc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M158 91c32 0 26-44 59-44h92c35 0 35 44 68 44" fill="none" stroke="#a8d79c" stroke-width="4" stroke-linecap="round"/>
+  <path d="M409 91c32 0 30-44 67-44h86" fill="none" stroke="#efc981" stroke-width="4" stroke-linecap="round"/>
+  <path d="M557 91c32 0 31 36 64 36h70" fill="none" stroke="#9acac3" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 7"/>
+  <g fill="#c9e6cc"><circle cx="49" cy="91" r="7"/><circle cx="158" cy="91" r="7"/><circle cx="377" cy="91" r="7"/><circle cx="744" cy="91" r="7"/></g>
+  <circle cx="562" cy="47" r="7" fill="#efc981"/>
+  <rect x="687" y="118" width="18" height="18" rx="4" fill="#9acac3"/>
+  <g font-family="ui-monospace,monospace" font-size="21" font-weight="600" letter-spacing="1">
+    <text x="217" y="32" fill="#c9e6cc">INTEGRATE</text>
+    <text x="470" y="32" fill="#efc981">KEEP</text>
+    <text x="604" y="154" fill="#b8ddd7">ARCHIVE</text>
+    <text x="49" y="126" fill="#edf6ec">MAIN</text>
+  </g>
+</svg>
